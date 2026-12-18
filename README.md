@@ -1,6 +1,3 @@
-That's helpful context. Since you are making this public on GitHub, your README should clearly establish your ownership, the security context, and the educational intent.
-
-Here is a revised, professional version of the README, specifically tailored for a security researcher (like yourself, Lordsmh) publishing vulnerability research, making sure to balance technical detail with responsible disclosure language.
 
 🔴 RASC Decoder Arbitrary Code Execution PoC (Lordsmh)
 
